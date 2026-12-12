@@ -1,5 +1,8 @@
 # LocalAgent
 
+[![tests](https://github.com/ManzilS/localagent/actions/workflows/tests.yml/badge.svg)](https://github.com/ManzilS/localagent/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 A local-first personal AI assistant that works with files, documents, websites, and desktop apps. LocalAgent combines a local model through Ollama with optional connected model providers, a desktop interface, and tools for carrying out tasks.
 
 **Status: active development (0.4.0).** This is an experimental project, not a finished product. Features and integrations vary in maturity. Automated tests do not establish reliable operation across every app, model, or operating system.
