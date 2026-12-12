@@ -120,3 +120,7 @@ The test workflow runs on pushes and pull requests. The separate app-build workf
 ## Contributing
 
 Issues and focused pull requests are welcome. Include reproduction steps, operating system, Python version, and relevant redacted output. Do not upload credentials, personal documents, browser session data, or complete unreviewed logs. Explain how changes were verified and distinguish automated tests from live integration checks.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
